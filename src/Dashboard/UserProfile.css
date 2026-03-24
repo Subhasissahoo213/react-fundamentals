@@ -1,0 +1,64 @@
+/* Container for each user card */
+.user-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  margin: 15px;
+  width: 220px;
+  text-align: center;
+  /* Modern soft shadow */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+/* Hover effect to make it interesting */
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  border-color: #646cff;
+}
+
+/* FIXING THE NAME COLOR HERE */
+.user-card h2 {
+  margin: 0 0 10px 0;
+  color: #083e74; /* A strong dark blue/grey color */
+  font-size: 1.6rem;
+  font-weight: 700;
+  /* Optional: adds a nice gradient to the name */
+  background: linear-gradient(45deg, #1a1a1a, #4a90e2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Styling for Age and Status */
+.user-card p {
+  color: #666;
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.user-card p b {
+  color: #333;
+}
+
+/* Status Badge styling */
+.status-label {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.admin {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.regular {
+  background-color: #f5f5f5;
+  color: #757575;
+}
