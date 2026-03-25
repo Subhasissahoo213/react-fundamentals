@@ -2,17 +2,17 @@ import React, { useState } from "react";
 import "./Counter.css";
 
 function Counter() {
-  // State 1: The Number (Counter Exercise)
+  
   const [count, setCount] = useState(0);
 
-  // State 2: Dark Mode toggle (Light Switch Analogy)
+  
   const [isDarkMode, setIsDarkMode] = useState(false);
 
-  // Logic functions
+
   const increment = () => setCount(count + 1);
   
   const decrement = () => {
-    // CHALLENGE: Prevent going below zero
+
     if (count > 0) {
       setCount(count - 1);
     }

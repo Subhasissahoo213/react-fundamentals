@@ -3,12 +3,11 @@
   justify-content: center;
   align-items: center;
   padding: 40px;
-  transition: all 0.5s ease; /* Smooth background change */
+  transition: all 0.5s ease; 
   border-radius: 20px;
   margin: 20px;
 }
 
-/* Light/Dark theme styles */
 .light { background-color: #f0f2f5; }
 .dark { background-color: #2d3436; }
 
@@ -36,7 +35,7 @@ h1 { font-size: 1.5rem; margin-bottom: 20px; }
 }
 
 .count-display.zero {
-  color: #ff7675; /* Red if zero */
+  color: #ff7675; 
 }
 
 .button-group {
